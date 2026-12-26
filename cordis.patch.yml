@@ -1,0 +1,4 @@
+# dsh-usage-capsule bundle patch
+- insert:
+    - id: dsh-usage-capsule
+      name: dsh-usage-capsule

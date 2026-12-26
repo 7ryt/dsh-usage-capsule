@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance & Usage Capsule",
+    "description": "A chat action-bar capsule for your DeepSeek balance, estimated spend today, a 7-day trend and active-session token usage with cache-hit rate."
+  }
+}
