@@ -1,8 +1,17 @@
 {
   "name": "dsh-usage-capsule",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A DeepSeek Harness chat capsule showing your DeepSeek balance, estimated spend today, a 7-day trend and active-session token usage.",
   "license": "MIT",
+  "author": "7ryt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7ryt/dsh-usage-capsule.git"
+  },
+  "homepage": "https://github.com/7ryt/dsh-usage-capsule#readme",
+  "bugs": {
+    "url": "https://github.com/7ryt/dsh-usage-capsule/issues"
+  },
   "keywords": [
     "deepseek",
     "deepseek-harness",

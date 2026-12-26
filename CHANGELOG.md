@@ -2,6 +2,14 @@
 
 All notable changes to `dsh-usage-capsule` are documented here. The project follows [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] — 2026-12-26
+
+### Changed
+
+- Restyled the pill, popover, chart, progress indicator, icon and preview to match DeepSeek Harness's native blue-black theme instead of the previous green accent.
+- Theme tokens are now scoped to both the action-bar root and the portalled popover, so borders, dividers and muted text resolve consistently in the live UI.
+- Rebuilt the fictional-data preview against a blue-black Harness-style backdrop; only today's bar uses the highlighted series.
+
 ## [1.1.0] — 2026-12-26
 
 First public release. Formerly developed privately as `dsh-usage-widget` 1.0.x.
